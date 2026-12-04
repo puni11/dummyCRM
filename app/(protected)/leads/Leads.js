@@ -2005,7 +2005,7 @@ export default function App({ session }) {
             </div>
           </div>
         </div>
-      )}
+      )}  
 
       <MobileFilter
         isMobileFiltersOpen={isMobileFiltersOpen}
